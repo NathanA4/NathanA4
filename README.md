@@ -1,4 +1,4 @@
-# Hi, I'm Nathaniel Kebere 👋
+# Hi, I'm Natnael Kebere 👋
 
 I'm a Software Engineering student who builds full stack apps and simulation tools, mostly in Python and React. I like working on problems where software meets the real world, like energy systems and cities.
 
